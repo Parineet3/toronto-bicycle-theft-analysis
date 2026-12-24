@@ -1,0 +1,122 @@
+[
+  {
+    "OCC_HOUR":0,
+    "BIKE_SPEED":null,
+    "BIKE_COST":null,
+    "OCC_MONTH":"October",
+    "OCC_DOW":"Sunday",
+    "DIVISION":"D51",
+    "PREMISES_TYPE":"Outside",
+    "LOCATION_TYPE":"Streets, Roads, Highways (Bicycle Path, Private Road)",
+    "BIKE_TYPE":"RC",
+    "BIKE_COLOUR":"LBL"
+  },
+  {
+    "OCC_HOUR":12,
+    "BIKE_SPEED":18.0,
+    "BIKE_COST":null,
+    "OCC_MONTH":"October",
+    "OCC_DOW":"Wednesday",
+    "DIVISION":"D55",
+    "PREMISES_TYPE":"Outside",
+    "LOCATION_TYPE":"Streets, Roads, Highways (Bicycle Path, Private Road)",
+    "BIKE_TYPE":"MT",
+    "BIKE_COLOUR":"BLK"
+  },
+  {
+    "OCC_HOUR":2,
+    "BIKE_SPEED":21.0,
+    "BIKE_COST":null,
+    "OCC_MONTH":"July",
+    "OCC_DOW":"Friday",
+    "DIVISION":"D13",
+    "PREMISES_TYPE":"Other",
+    "LOCATION_TYPE":"Private Property Structure (Pool, Shed, Detached Garage)",
+    "BIKE_TYPE":"MT",
+    "BIKE_COLOUR":"OTH"
+  },
+  {
+    "OCC_HOUR":14,
+    "BIKE_SPEED":18.0,
+    "BIKE_COST":1000.0,
+    "OCC_MONTH":"April",
+    "OCC_DOW":"Saturday",
+    "DIVISION":"D14",
+    "PREMISES_TYPE":"Apartment",
+    "LOCATION_TYPE":"Apartment (Rooming House, Condo)",
+    "BIKE_TYPE":"RC",
+    "BIKE_COLOUR":"WHI"
+  },
+  {
+    "OCC_HOUR":9,
+    "BIKE_SPEED":24.0,
+    "BIKE_COST":850.0,
+    "OCC_MONTH":"March",
+    "OCC_DOW":"Wednesday",
+    "DIVISION":"D11",
+    "PREMISES_TYPE":"Other",
+    "LOCATION_TYPE":"Other Non Commercial \/ Corporate Places (Non-Profit, Gov'T, Firehall)",
+    "BIKE_TYPE":"OT",
+    "BIKE_COLOUR":"BLK"
+  },
+  {
+    "OCC_HOUR":16,
+    "BIKE_SPEED":21.0,
+    "BIKE_COST":150.0,
+    "OCC_MONTH":"July",
+    "OCC_DOW":"Wednesday",
+    "DIVISION":"D52",
+    "PREMISES_TYPE":"Outside",
+    "LOCATION_TYPE":"Streets, Roads, Highways (Bicycle Path, Private Road)",
+    "BIKE_TYPE":"RC",
+    "BIKE_COLOUR":"BLU"
+  },
+  {
+    "OCC_HOUR":21,
+    "BIKE_SPEED":21.0,
+    "BIKE_COST":1500.0,
+    "OCC_MONTH":"September",
+    "OCC_DOW":"Sunday",
+    "DIVISION":"D22",
+    "PREMISES_TYPE":"House",
+    "LOCATION_TYPE":"Single Home, House (Attach Garage, Cottage, Mobile)",
+    "BIKE_TYPE":"OT",
+    "BIKE_COLOUR":"BLK"
+  },
+  {
+    "OCC_HOUR":6,
+    "BIKE_SPEED":2.0,
+    "BIKE_COST":1000.0,
+    "OCC_MONTH":"April",
+    "OCC_DOW":"Friday",
+    "DIVISION":"D51",
+    "PREMISES_TYPE":"House",
+    "LOCATION_TYPE":"Single Home, House (Attach Garage, Cottage, Mobile)",
+    "BIKE_TYPE":"SC",
+    "BIKE_COLOUR":"WHI"
+  },
+  {
+    "OCC_HOUR":2,
+    "BIKE_SPEED":1.0,
+    "BIKE_COST":650.0,
+    "OCC_MONTH":"May",
+    "OCC_DOW":"Thursday",
+    "DIVISION":"D51",
+    "PREMISES_TYPE":"House",
+    "LOCATION_TYPE":"Single Home, House (Attach Garage, Cottage, Mobile)",
+    "BIKE_TYPE":"RG",
+    "BIKE_COLOUR":"BLK"
+  },
+  {
+    "OCC_HOUR":12,
+    "BIKE_SPEED":7.0,
+    "BIKE_COST":700.0,
+    "OCC_MONTH":"April",
+    "OCC_DOW":"Wednesday",
+    "DIVISION":"D52",
+    "PREMISES_TYPE":"Apartment",
+    "LOCATION_TYPE":"Apartment (Rooming House, Condo)",
+    "BIKE_TYPE":"RG",
+    "BIKE_COLOUR":"GRY"
+  }
+]

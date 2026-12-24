@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bicycle Recovery Predictor</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; padding: 30px; }
+    .card { max-width: 640px; margin: auto; background: white; padding: 25px 30px;
+            border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h1 { margin-top: 0; font-size: 24px; }
+    p.note { color: #555; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+    label { font-size: 13px; font-weight: bold; display: block; margin-bottom: 4px; }
+    select, input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px;
+                    box-sizing: border-box; }
+    .wide { grid-column: span 2; }
+    button { margin-top: 20px; width: 100%; padding: 12px; font-size: 16px; border: none;
+             border-radius: 6px; background: #1f6feb; color: white; cursor: pointer; }
+    .result { margin-top: 22px; padding: 16px; border-radius: 8px; font-size: 18px; }
+    .higher { background: #e6f4ea; border: 1px solid #34a853; }
+    .lower  { background: #fdecea; border: 1px solid #d93025; }
+    .small { font-size: 13px; color: #555; }
+  </style>
+</head>
+<body>
+<div class="card">
+  <nav style="margin-bottom:14px;font-size:14px"><a href="/form" style="margin-right:14px;color:#1f6feb;text-decoration:none">Recovery predictor</a><a href="/match" style="color:#1f6feb;text-decoration:none">Lost &amp; Found matcher</a></nav>
+  <h1>Bicycle Recovery Predictor</h1>
+  <p class="note">Enter the details of a stolen bike to see whether it has a higher or lower
+     than usual chance of being recovered. (COMP309 Group Project - Toronto Police open data)</p>
+
+  <form method="POST" action="/form">
+    <div class="grid">
+      <div>
+        <label>Month stolen</label>
+        <select name="OCC_MONTH">
+          {% for m in options["OCC_MONTH"] %}
+          <option value="{{ m }}" {% if values.get("OCC_MONTH") == m %}selected{% endif %}>{{ m }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Day of week</label>
+        <select name="OCC_DOW">
+          {% for d in options["OCC_DOW"] %}
+          <option value="{{ d }}" {% if values.get("OCC_DOW") == d %}selected{% endif %}>{{ d }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Hour stolen (0-23)</label>
+        <input type="number" name="OCC_HOUR" min="0" max="23" required
+               value="{{ values.get('OCC_HOUR', 18) }}">
+      </div>
+      <div>
+        <label>Police division</label>
+        <select name="DIVISION">
+          {% for d in options["DIVISION"] %}
+          <option value="{{ d }}" {% if values.get("DIVISION") == d %}selected{% endif %}>{{ d }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Premises type</label>
+        <select name="PREMISES_TYPE">
+          {% for p in options["PREMISES_TYPE"] %}
+          <option value="{{ p }}" {% if values.get("PREMISES_TYPE") == p %}selected{% endif %}>{{ p }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Bike type</label>
+        <select name="BIKE_TYPE">
+          {% for b in options["BIKE_TYPE"] %}
+          <option value="{{ b }}" {% if values.get("BIKE_TYPE") == b %}selected{% endif %}>{{ bike_types.get(b, b) }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="wide">
+        <label>Location type</label>
+        <select name="LOCATION_TYPE">
+          {% for l in options["LOCATION_TYPE"] %}
+          <option value="{{ l }}" {% if values.get("LOCATION_TYPE") == l %}selected{% endif %}>{{ l }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Main colour (code)</label>
+        <select name="BIKE_COLOUR">
+          {% for c in options["BIKE_COLOUR"] %}
+          <option value="{{ c }}" {% if values.get("BIKE_COLOUR") == c %}selected{% endif %}>{{ c }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label>Number of gears</label>
+        <input type="number" name="BIKE_SPEED" min="1" max="30"
+               value="{{ values.get('BIKE_SPEED', 21) }}">
+      </div>
+      <div class="wide">
+        <label>Bike cost ($) - leave empty if unknown</label>
+        <input type="number" name="BIKE_COST" min="0" value="{{ values.get('BIKE_COST', 800) }}">
+      </div>
+    </div>
+    <button type="submit">Predict</button>
+  </form>
+
+  {% if result %}
+  <div class="result {{ 'higher' if result.higher else 'lower' }}">
+    <strong>{{ result.prediction }}</strong><br>
+    <span class="small">Risk score: {{ result.risk_score }} (cut-off 0.25). The score ranks bikes
+      against each other; it is not a real-world probability. Only about 1 in 100 stolen bikes
+      in Toronto is recovered.</span>
+  </div>
+  {% endif %}
+</div>
+</body>
+</html>

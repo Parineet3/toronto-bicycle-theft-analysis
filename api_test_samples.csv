@@ -1,0 +1,11 @@
+OCC_HOUR,BIKE_SPEED,BIKE_COST,OCC_MONTH,OCC_DOW,DIVISION,PREMISES_TYPE,LOCATION_TYPE,BIKE_TYPE,BIKE_COLOUR,ACTUAL
+0,,,October,Sunday,D51,Outside,"Streets, Roads, Highways (Bicycle Path, Private Road)",RC,LBL,1
+12,18.0,,October,Wednesday,D55,Outside,"Streets, Roads, Highways (Bicycle Path, Private Road)",MT,BLK,1
+2,21.0,,July,Friday,D13,Other,"Private Property Structure (Pool, Shed, Detached Garage)",MT,OTH,1
+14,18.0,1000.0,April,Saturday,D14,Apartment,"Apartment (Rooming House, Condo)",RC,WHI,1
+9,24.0,850.0,March,Wednesday,D11,Other,"Other Non Commercial / Corporate Places (Non-Profit, Gov'T, Firehall)",OT,BLK,1
+16,21.0,150.0,July,Wednesday,D52,Outside,"Streets, Roads, Highways (Bicycle Path, Private Road)",RC,BLU,0
+21,21.0,1500.0,September,Sunday,D22,House,"Single Home, House (Attach Garage, Cottage, Mobile)",OT,BLK,0
+6,2.0,1000.0,April,Friday,D51,House,"Single Home, House (Attach Garage, Cottage, Mobile)",SC,WHI,0
+2,1.0,650.0,May,Thursday,D51,House,"Single Home, House (Attach Garage, Cottage, Mobile)",RG,BLK,0
+12,7.0,700.0,April,Wednesday,D52,Apartment,"Apartment (Rooming House, Condo)",RG,GRY,0
